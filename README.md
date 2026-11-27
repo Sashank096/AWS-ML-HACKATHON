@@ -7,7 +7,7 @@
 [![Pandas](https://img.shields.io/badge/Pandas-2.3.3-150458?logo=pandas)](https://pandas.pydata.org/)
 [![License](https://img.shields.io/badge/License-Challenge%20Project-lightgrey)](#)
 
-## 🚀 What is this?
+## 🚀  What is this?
 
 Business data rarely arrives clean.
 
